@@ -1,0 +1,12 @@
+** Date=8 Aug 23, 16:12:58, VistaRemote v20.9.14.2, D:\Sumit\2023\Cineline\CinelineAPI\Member\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=CL12, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:CL12, LicenseType:WWW !!!
+
+** Date=8 Aug 23, 16:13:34, VistaRemote v20.9.14.2, D:\Sumit\2023\Cineline\CinelineAPI\Member\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=CL12, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:CL12, LicenseType:WWW !!!
+

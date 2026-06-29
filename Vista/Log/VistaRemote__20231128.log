@@ -1,0 +1,12 @@
+** Date=28 Nov 23, 17:45:33, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v)
+Source=clsBook, Method=blnGenerateArrayList
+CinemaId=, TransactionId=
+Type=ERROR
+Statement=Error was Raised
+Description=System.ArgumentNullException: Value cannot be null.
+Parameter name: s
+   at System.IO.StringReader..ctor(String s)
+   at System.Xml.XmlDocument.LoadXml(String xml)
+   at Bigtree.VistaRemote.clsBook.blnGenerateArrayList(String strXML)
+WebServiceURL=http://103.240.210.46/VistaWebService/clsbook.asmx
+

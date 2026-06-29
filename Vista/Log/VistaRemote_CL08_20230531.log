@@ -1,0 +1,58 @@
+** Date=31 May 23, 16:20:10, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.20.9.11)
+Source=clsBook, Method=objExecute
+CinemaId=CL08, TransactionId=
+Type=ERROR
+Statement=FAILED: InitBook, Params: WWW--7325,,,,,,,,,,,,,,
+Description=-22, Invalid License Code !!!
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=31 May 23, 16:22:20, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.20.9.11)
+Source=clsBook, Method=objExecute
+CinemaId=CL08, TransactionId=
+Type=ERROR
+Statement=FAILED: InitBook, Params: WWW--7325,,,,,,,,,,,,,,
+Description=-22, Invalid License Code !!!
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=31 May 23, 16:36:31, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.20.9.11)
+Source=clsBook, Method=objExecute
+CinemaId=CL08, TransactionId=
+Type=ERROR
+Statement=FAILED: InitBook, Params: WWW--7325,,,,,,,,,,,,,,
+Description=-11, System.InvalidOperationException: Unable to read INI file: D:\VISTA\SalesSrvr\VistaSalesSrvr.ini
+   at Vista.Configuration.Ini.IniFileRepository.GetSettingInternal(String sectionName, String key, String iniFile)
+   at Vista.Configuration.Ini.IniFileRepository.GetSetting(String sectionName, String key, String iniFile)
+   at Vista.Configuration.Ini.AppIniFileRepository.GetSetting(RequestedSetting setting)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Vista.Configuration.Ini.AppIniFileRepository.GetSettings(IEnumerable`1 settings)
+   at Vista.Configuration.Client.ConfigurationReader.GetSettings(IEnumerable`1 settingsRequested)
+   at Vista.SalesServer.Utils.ReadAndCacheSettingValue(String settingNameSpace, String defaultValue, IConfigurationReader configReader, String cacheKey, Lazy`1 cacheService, Boolean writeDefaultIfMissing)
+   at Vista.SalesServer.Utils.GetIniSetting(String section, String setting, String defaultValue, Lazy`1 cacheService, String appName, IConfigurationReader configReader)
+   at Vista.SalesServer.Utils.GetIniSetting(String section, String setting, String defaultValue, Lazy`1 cacheService, IConfigurationReader configReader)
+   at Vista.SalesServer.KioskInterface.My_Class_Initialize()
+   at Vista.SalesServer.KioskInterface..ctor()
+   at Bigtree.VistaWebService.clsVSS.blnServerAction(String vstrCmdName, String vstrParam1, String vstrParam2, String vstrParam3, String vstrParam4, String vstrParam5, String vstrParam6)
+   at Bigtree.VistaWebService.objBook.udsInitBook(String strLicense, String strBizPartner)
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=31 May 23, 16:37:02, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.20.9.11)
+Source=clsBook, Method=objExecute
+CinemaId=CL08, TransactionId=
+Type=ERROR
+Statement=FAILED: InitBook, Params: WWW--7325,,,,,,,,,,,,,,
+Description=-11, System.InvalidOperationException: Unable to read INI file: D:\VISTA\SalesSrvr\VistaSalesSrvr.ini
+   at Vista.Configuration.Ini.IniFileRepository.GetSettingInternal(String sectionName, String key, String iniFile)
+   at Vista.Configuration.Ini.IniFileRepository.GetSetting(String sectionName, String key, String iniFile)
+   at Vista.Configuration.Ini.AppIniFileRepository.GetSetting(RequestedSetting setting)
+   at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at Vista.Configuration.Ini.AppIniFileRepository.GetSettings(IEnumerable`1 settings)
+   at Vista.Configuration.Client.ConfigurationReader.GetSettings(IEnumerable`1 settingsRequested)
+   at Vista.SalesServer.Utils.ReadAndCacheSettingValue(String settingNameSpace, String defaultValue, IConfigurationReader configReader, String cacheKey, Lazy`1 cacheService, Boolean writeDefaultIfMissing)
+   at Vista.SalesServer.Utils.GetIniSetting(String section, String setting, String defaultValue, Lazy`1 cacheService, String appName, IConfigurationReader configReader)
+   at Vista.SalesServer.Utils.GetIniSetting(String section, String setting, String defaultValue, Lazy`1 cacheService, IConfigurationReader configReader)
+   at Vista.SalesServer.KioskInterface.My_Class_Initialize()
+   at Vista.SalesServer.KioskInterface..ctor()
+   at Bigtree.VistaWebService.clsVSS.blnServerAction(String vstrCmdName, String vstrParam1, String vstrParam2, String vstrParam3, String vstrParam4, String vstrParam5, String vstrParam6)
+   at Bigtree.VistaWebService.objBook.udsInitBook(String strLicense, String strBizPartner)
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+

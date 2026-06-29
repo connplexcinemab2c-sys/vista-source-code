@@ -1,0 +1,6 @@
+** Date=23 Aug 24, 12:12:16, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=TEST, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:TEST, LicenseType:WWW !!!
+

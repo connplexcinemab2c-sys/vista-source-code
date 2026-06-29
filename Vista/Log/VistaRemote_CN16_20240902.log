@@ -1,0 +1,98 @@
+** Date=2 Sep 24, 15:49:35, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=blnSetReturnValue
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Description=System.InvalidCastException: Conversion from string "" to type 'Integer' is not valid. ---> System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(String Value)
+   --- End of inner exception stack trace ---
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(String Value)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(Object Value)
+   at Bigtree.VistaRemote.clsBook.blnSetReturnValue(String strCinemaId, objReturnProperties& objRetData)
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:49:36, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006386,|2|31|1|-1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=173, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:50:36, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=blnSetReturnValue
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Description=System.InvalidCastException: Conversion from string "" to type 'Integer' is not valid. ---> System.FormatException: Input string was not in a correct format.
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ParseDouble(String Value, NumberFormatInfo NumberFormat)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(String Value)
+   --- End of inner exception stack trace ---
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(String Value)
+   at Microsoft.VisualBasic.CompilerServices.Conversions.ToInteger(Object Value)
+   at Bigtree.VistaRemote.clsBook.blnSetReturnValue(String strCinemaId, objReturnProperties& objRetData)
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:50:36, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006386,|2|31|1|-1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=173, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:55:54, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006386,|1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:57:05, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006386,|1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 15:57:30, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006386
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006386,|1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 20:06:32, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006455
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006455,|1|194|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 20:12:04, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006461
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006461,|1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 20:12:17, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006461
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006461,|1|204|1|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+
+** Date=2 Sep 24, 20:14:05, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v4.18.7.17)
+Source=clsBook, Method=objExecute
+CinemaId=CN16, TransactionId=20000006461
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20000006461,|1|204|2|-1|,,WWW--8295,,,,,,,,,,,
+Description=5, 
+WebServiceURL=http://115.247.198.194/VistaWebService/clsbook.asmx
+

@@ -1,0 +1,12 @@
+** Date=23 Aug 24, 12:14:00, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=CL10, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:CL10, LicenseType:WWW !!!
+
+** Date=23 Aug 24, 12:19:58, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=CL10, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:CL10, LicenseType:WWW !!!
+

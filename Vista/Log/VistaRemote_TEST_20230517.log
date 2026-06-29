@@ -1,0 +1,30 @@
+** Date=17 May 23, 10:07:02, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138685
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000138685,1818,0001,2,False,WWW--7356,Y,N,,,,,,,
+Description=2, System.Exception: Not enough seats are available to book the order
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+
+** Date=17 May 23, 10:08:47, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138685
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000138685,1889,0018,2,False,WWW--7356,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+
+** Date=17 May 23, 10:10:11, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138685
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000138685,1899,0019,2,False,WWW--7356,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+

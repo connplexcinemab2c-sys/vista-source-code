@@ -1,0 +1,16 @@
+** Date=4 Oct 23, 16:22:12, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20001282378
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20001282378,&lt;order&gt;&lt;conc&gt;&lt;itemid&gt;790&lt;/itemid&gt;&lt;qty&gt;1&lt;/qty&gt;&lt;price&gt;24762&lt;/price&gt;&lt;/conc&gt;&lt;/order&gt;,,WWW-0000000021-7309,,,,,,,,,,,
+Description=-3, You are NOT authorised to use this Service (106.201.241.236)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=4 Oct 23, 16:22:54, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20001282378
+Type=ERROR
+Statement=FAILED: AddConcessions, Params: 20001282378,&lt;order&gt;&lt;conc&gt;&lt;itemid&gt;790&lt;/itemid&gt;&lt;qty&gt;1&lt;/qty&gt;&lt;price&gt;24762&lt;/price&gt;&lt;/conc&gt;&lt;/order&gt;,,WWW-0000000021-7309,,,,,,,,,,,
+Description=-3, You are NOT authorised to use this Service (106.201.241.236)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+

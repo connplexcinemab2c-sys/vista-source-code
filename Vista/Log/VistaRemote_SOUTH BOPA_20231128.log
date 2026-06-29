@@ -1,0 +1,14 @@
+** Date=28 Nov 23, 16:33:52, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnFetchInfo
+CinemaId=SOUTH BOPA, TransactionId=
+Type=ERROR
+Description=Description : Cinema/License NOT found for Cinema:SOUTH BOPA, LicenseType:WWW !!!
+
+** Date=28 Nov 23, 17:45:33, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\ (VistaWebService v)
+Source=clsBook, Method=objExecute
+CinemaId=SOUTH BOPA, TransactionId=20000023369
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000023369,4925,True,1234123412341234,0000000021,9,9,123,Sumit Panchal,9428646835,TheConnplex,pickup,WWW-W-6614,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=-3, You are NOT authorised to use this Service (171.50.247.78)
+WebServiceURL=http://103.240.210.46/VistaWebService/clsbook.asmx
+

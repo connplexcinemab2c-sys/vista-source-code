@@ -1,0 +1,17 @@
+** Date=12 May 23, 15:15:54, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=test, TransactionId=test
+Type=ERROR
+Statement=FAILED: GetSeatLayout, Params: test,1212,WWW--7356,N,,N,No,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+
+** Date=12 May 23, 15:15:54, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objUnpackSeatLayoutData
+CinemaId=test, TransactionId=
+Type=ERROR
+Statement=Inconsistant SeatsData : 
+Description=System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at Bigtree.VistaRemote.clsBook.objUnpackSeatLayoutData(String strCinemaId, String strLayoutData, Boolean blnScreenOnTop)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+

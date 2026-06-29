@@ -1,0 +1,106 @@
+** Date=2 Jun 23, 17:47:57, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141160
+Type=ERROR
+Statement=FAILED: SetSeats, Params: 20000141160,2351,|1|0000000005|2|2|18,WWW-MOVIEMAX-7356,,,,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 17:48:53, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141160
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000141160,2351,True,1234123412341234,0000000004,9,9,123,Sumit,9820816637,testing,pickup,WWW-MOVIEMAX-7356,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=5, System.Exception: An unexpected error/database error/component error has occured
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsCommitBook(String strTransId, Int64 intSessId, Boolean blnPaid, String strCardData, String strCustomerName, String strCustomerPhone, String strComments, String strPickupName, String strLicense, String strAdditionalInfo, String strPaymentData, String strMultiPaymentDetails)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 17:52:45, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141164
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000141164,2351,True,1234123412341234,0000000004,9,9,123,Sumit,9820816637,testing,pickup,WWW-MOVIEMAX-7356,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=5, System.Exception: An unexpected error/database error/component error has occured
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsCommitBook(String strTransId, Int64 intSessId, Boolean blnPaid, String strCardData, String strCustomerName, String strCustomerPhone, String strComments, String strPickupName, String strLicense, String strAdditionalInfo, String strPaymentData, String strMultiPaymentDetails)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:05:08, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=
+Type=ERROR
+Statement=FAILED: InitBook, Params: WWW-MOVIEMAX-7356,,,,,,,,,,,,,,
+Description=-22, Invalid License Code !!!
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:09:34, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141173
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000141173,2351,0001,1,False,WWW-MOVIEMAX-7309,Y,N,,,,,,,
+Description=2, System.Exception: Not enough seats are available to book the order
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:11:07, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141173
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000141173,2337,0001,1,False,WWW-MOVIEMAX-7309,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:11:29, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141173
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000141173,2337,0305,1,False,WWW-MOVIEMAX-7309,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:11:53, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141173
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000141173,2338,0305,1,False,WWW-MOVIEMAX-7309,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:18:47, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141175
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000141175,2338,True,1234123412341234,0000000004,9,9,123,Sumit,9820816637,testing,pickup,WWW-MOVIEMAX-7309,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=5, System.Exception: An unexpected error/database error/component error has occured
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsCommitBook(String strTransId, Int64 intSessId, Boolean blnPaid, String strCardData, String strCustomerName, String strCustomerPhone, String strComments, String strPickupName, String strLicense, String strAdditionalInfo, String strPaymentData, String strMultiPaymentDetails)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:30:39, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141176
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000141176,2338,True,1234123412341234,0000000004,9,9,123,Viraj Patel,9820816637,testing,pickup,WWW-MOVIEMAX-7309,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=5, System.Exception: An unexpected error/database error/component error has occured
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsCommitBook(String strTransId, Int64 intSessId, Boolean blnPaid, String strCardData, String strCustomerName, String strCustomerPhone, String strComments, String strPickupName, String strLicense, String strAdditionalInfo, String strPaymentData, String strMultiPaymentDetails)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=2 Jun 23, 19:32:51, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000141176
+Type=ERROR
+Statement=FAILED: CommitBook, Params: 20000141176,2338,True,1234123412341234,0000000021,9,9,123,Viraj Patel,9820816637,testing,pickup,WWW-MOVIEMAX-7309,|MemberCard=|DiscountAmount=0.00|TicketsPrinted=0|UseVPG=False|ClientId=|AppId=|RefNo=|RefDetail=|AuthCode=|BizPartner=|,
+Description=5, System.Exception: An unexpected error/database error/component error has occured
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsCommitBook(String strTransId, Int64 intSessId, Boolean blnPaid, String strCardData, String strCustomerName, String strCustomerPhone, String strComments, String strPickupName, String strLicense, String strAdditionalInfo, String strPaymentData, String strMultiPaymentDetails)
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+

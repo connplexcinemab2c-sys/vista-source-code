@@ -1,0 +1,470 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Bigtree.VistaRemote
+</name>
+</assembly>
+<members>
+<member name="M:Bigtree.VistaRemote.CWS.wsBook.#ctor">
+	<remarks/>
+</member><member name="E:Bigtree.VistaRemote.CWS.wsBook.objTestCompleted">
+	<remarks/>
+</member><member name="E:Bigtree.VistaRemote.CWS.wsBook.objExecuteCompleted">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objTest(System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.BeginobjTest(System.String,System.AsyncCallback,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.EndobjTest(System.IAsyncResult)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objTestAsync(System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objTestAsync(System.String,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objExecute(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.BeginobjExecute(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.AsyncCallback,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.EndobjExecute(System.IAsyncResult)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objExecuteAsync(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.objExecuteAsync(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.CWS.wsBook.CancelAsync(System.Object)">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.wsBook">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.blnSuccess">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.intException">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.strException">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.strTransId">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.strData">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objReturnProperties.strVersion">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.objReturnProperties">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.objTestCompletedEventHandler">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objTestCompletedEventArgs.Result">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.objTestCompletedEventArgs">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.objExecuteCompletedEventHandler">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.CWS.objExecuteCompletedEventArgs.Result">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.CWS.objExecuteCompletedEventArgs">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.#ctor">
+	<remarks/>
+</member><member name="E:Bigtree.VistaRemote.Cinema.VistaWebService.objTestCompleted">
+	<remarks/>
+</member><member name="E:Bigtree.VistaRemote.Cinema.VistaWebService.objExecuteCompleted">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objTest">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.BeginobjTest(System.AsyncCallback,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.EndobjTest(System.IAsyncResult)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objTestAsync">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objTestAsync(System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objExecute(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.BeginobjExecute(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.AsyncCallback,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.EndobjExecute(System.IAsyncResult)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objExecuteAsync(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.objExecuteAsync(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Object)">
+	<remarks/>
+</member><member name="M:Bigtree.VistaRemote.Cinema.VistaWebService.CancelAsync(System.Object)">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.VistaWebService">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.blnSuccess">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.intException">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.strException">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.strTransId">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.strData">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objReturnProperties.strVersion">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.objReturnProperties">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.objTestCompletedEventHandler">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objTestCompletedEventArgs.Result">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.objTestCompletedEventArgs">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.objExecuteCompletedEventHandler">
+	<remarks/>
+</member><member name="P:Bigtree.VistaRemote.Cinema.objExecuteCompletedEventArgs.Result">
+	<remarks/>
+</member><member name="T:Bigtree.VistaRemote.Cinema.objExecuteCompletedEventArgs">
+	<remarks/>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pcurTotal">
+	<summary>
+ Total value of the transaction
+ </summary>
+	<remarks>This is the amount to be charged to the customer</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pcurTicketsTotal">
+	<summary>
+ Total value of the tickets purchased
+ </summary>
+	<remarks>Total of tickets used to display in summary</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pcurFoodTotal">
+	<summary>
+ Total value of the food purchased
+ </summary>
+	<remarks>Total of food used to display in summary</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pcurBookingFee">
+	<summary>
+ Booking Fee or Convenience charge to be charged on the transaction.
+ </summary>
+	<remarks>Extra fee for the services provided. This amount is included in curTotal property</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pintBookId">
+	<summary>
+ Booking Id (Numeric)
+ </summary>
+	<remarks>Booking Id which can be used to pickup tickets</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrBookIdEx">
+	<summary>
+ Booking Id (Extended)
+ </summary>
+	<remarks>Booking Id which can be used to pickup tickets</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrBookId">
+	<summary>
+ Booking Id (Text)
+ </summary>
+	<remarks>Booking Id which can be used to pickup tickets</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pintException">
+	<summary>
+ Error number
+ </summary>
+	<remarks>Number used to track the error</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pintExceptionEx">
+	<summary>
+ Extra information about the error
+ </summary>
+	<remarks>Few errors provide extra information in this property</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrException">
+	<summary>
+ Error description
+ </summary>
+	<remarks>Description which can be displayed</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrSeatInfo">
+	<summary>
+ Seat Information of the tickets in this transaction
+ </summary>
+	<remarks>Seat information which can be displayed in summary</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrTransId">
+	<summary>
+ Temporary Transaction Id
+ </summary>
+	<remarks>Temporary Transaction Id returned by blnInitBook method</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pcolA">
+	<summary>
+ Collection of seat layout
+ </summary>
+	<remarks>Collection and objects of seat layout used to parse the actual seat layout</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.plngAuditNumber">
+	<summary>
+ Transaction Id of VISTA transaction
+ </summary>
+	<remarks>Only available for PAID booking</remarks>
+</member><member name="F:Bigtree.VistaRemote.clsBook.pstrPrintData">
+	<summary>
+ Get Unicode Print Stream
+ </summary>
+	<remarks>Unicode Print Stream to convert to Bynary String for Direct Printing to the specified Printer</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnSetSettings(System.String,System.String)">
+	<summary>
+ Set the value of a setting
+ </summary>
+	<param name="strSetting">Name of the setting</param>
+	<param name="strValue">Value to be set</param>
+	<returns>TRUE if the value was updated else FALSE</returns>
+	<remarks>Used to set the settings required by VistaRemote to work properly. Basic settings like "ConnectionString" and "LicenseType" are mandatory</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strGetSettings(System.String)">
+	<summary>
+ Get the value of a setting
+ </summary>
+	<param name="strSetting">Name of the setting</param>
+	<returns>Returns the current value of the setting</returns>
+	<remarks>Used to retrieve the value in case needed</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strGetValue(System.String)">
+	<summary>
+ Returns the value as per the Name passed
+ </summary>
+	<param name="strName">Name of the parameter for which the value is returned</param>
+	<returns>String</returns>
+	<remarks>Used very rarely for some specific custom actions asked by a customer</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.intSeatsAvail(System.String,System.Int64,System.String)">
+	<summary>
+ Returns the total UNSOLD seat count of a particular show or area category.
+ </summary>
+	<param name="strCinemaCode">Cinema Code as in VISTACS database</param>
+	<param name="lngSessionId">Session Id of the show</param>
+	<param name="strAreaCode">Area Category code</param>
+	<returns>No. of UNSOLD seats in a particular show or area category</returns>
+	<remarks>Area category when left BLANK returns for the show</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnTestRemote(System.String)">
+	<summary>
+ Test VistaRemote communication with Cinema
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Simply tests the communication between VistaRemote and Cinema Software</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnBookingVerify(System.String,System.String,System.Int64,System.Int64,System.String,System.Int16,System.Boolean)">
+	<summary>
+ Used to verify a booking
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strKey">Key to identify the booking</param>
+	<param name="lngBookingId">Booking Id</param>
+	<param name="lngSessionId">Session Id</param>
+	<param name="strTypeCode">Ticket Type</param>
+	<param name="intQty">Quantity</param>
+	<param name="blnPaid">PAID or UNPAID</param>
+	<returns>TRUE if the booking is verified</returns>
+	<remarks>To verify bookings</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strBookingStatus(System.String,System.Int64)">
+	<summary>
+ Retrieve the status of Booking
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Booking Id</param>
+	<returns>Status of the Booking. P = PAID, U = UNPAID, C = Cancelled, A = Auto Cancelled</returns>
+	<remarks>To be used by the remote system to track the status of the booking at Cinema</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnInitBook(System.String)">
+	<summary>
+ Initialised the system to accept a booking.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>If successful, sets the value of strTransId which is used in future communication with VistaRemote in regards to this transaction</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnGetTicketPrintData(System.String,System.String,System.String)">
+	<summary>
+ Get the PrintData for a particular Printer Type. This method is used during the transaction.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="strPrinterType">Printer Type as set in a particular Cinema</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>If successful this one sets lots of properties like Booking Id, seat info, etc. This method can be called multiple times to add more seats (of same or different show) to the transaction.</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnGetBookingPickupStream(System.String,System.Int64,System.String,System.String,System.String)">
+	<summary>
+ Get the PrintData for a particular Printer Type. This method is used to print tickets for PAID bookings.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Booking Id</param>
+	<param name="strPrinterType">Printer Type as set in a particular Cinema</param>
+	<param name="strCardNumber">Credit Card Number which can be used to find the booking</param>
+	<param name="strBarcode">Barcode which can be used to find the booking</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>If successful this one sets the property strPrintData</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnBookingCollected(System.String,System.Int64,System.String,System.String,System.Int32)">
+	<summary>
+ Set the Booking as collected.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Booking Id</param>
+	<param name="intPrintCount">No. of tickets printed successfully</param>
+	<param name="strCardNumber">Credit Card Number which can be used to find the booking</param>
+	<param name="strBarcode">Barcode which can be used to find the booking</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>If successful this one sets the booking as picked up / collected</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnAddSeats(System.String,System.String,System.Int64,System.String,System.Int16,System.Boolean)">
+	<summary>
+ Adds seats to the transaction.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="lngSessionId">Session Id to book tickets for</param>
+	<param name="strTypeCode">Code of Ticket type / Category of tickets (e.g. Gold, Silver)</param>
+	<param name="intQty">Quantity of tickets to book</param>
+	<param name="blnUserSelectedSeating">Set this as TRUE if you are going to handle the seat layout. For automatic seat selection, set it as FALSE</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>If successful this one sets lots of properties like Booking Id, seat info, etc. This method can be called multiple times to add more seats (of same or different show) to the transaction.</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnAddConcessions(System.String,System.String,System.String,System.Int16)">
+	<summary>
+ Adds food items to the transaction.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="strItemId">Code of food item to be ordered</param>
+	<param name="intQty">Quantity of the food item to be ordered</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>This one resets the total</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnSetBookingFee(System.String,System.String,System.Decimal,System.Int16)">
+	<summary>
+ Overrides the booking fee set by Cinema
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="curAmount">Amount to be charged as booking fee</param>
+	<param name="intQty">Number of times the amount is to be multiplied (can be 1)</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Overrides the booking fee set by cinema or by last call</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnCommitBook(System.String,System.String,System.Int64,System.Boolean,System.String,System.String,System.Int16,System.Int16,System.String,System.String,System.String,System.String,System.String)">
+	<summary>
+ Commits the booking at the cinema. 
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="lngSessionId">Session Id for which the tickets where booked</param>
+	<param name="blnPaid">TRUE for PAID booking else FALSE</param>
+	<param name="strCardNo">Credit Card number to link with this transaction</param>
+	<param name="strCardType">Type of Card - VISA, MASTERCARD, etc</param>
+	<param name="sntCardExpiryMonth">Expiry Month</param>
+	<param name="sntCardExpiryYear">Expiry Year</param>
+	<param name="strCardCVV">CVV</param>
+	<param name="strCustomerName">Name of customer as on Card</param>
+	<param name="strCustomerPhone">Customer Phone number</param>
+	<param name="strComments">Comments to write for this booking</param>
+	<param name="strPickupName">Name of the person who will pickup the tickets</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>PAID Bookings once committed cannot be cancelled, UNPAID booking can be cancelled using blnCancelBook method</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnCommitBookEx(System.String,System.String,System.Int64,System.String,System.String,System.String,System.String,System.String)">
+	<summary>
+ Commits the booking at the cinema. 
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="lngSessionId">Session Id for which the tickets where booked</param>
+	<param name="strCustomerName">Name of customer as on Card</param>
+	<param name="strCustomerPhone">Customer Phone number</param>
+	<param name="strComments">Comments to write for this booking</param>
+	<param name="strPickupName">Name of the person who will pickup the tickets</param>
+	<param name="strMultiPaymentDetails">String containing multiple payment details. e.g: |PAYTYPE1=M|AMOUNT1=1200|PAYTYPE2=AB00000012|AMOUNT2=4200| Note that the payment type code should exist and the amount is in cents/paise so 1200 means Rs. 12 and 4200 means Rs. 42 and 1525 means Rs. 15.25</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>PAID Bookings once committed cannot be cancelled, UNPAID booking can be cancelled using blnCancelBook method</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnContinueTrans(System.String,System.String)">
+	<summary>
+ Resets the timer at cinema and extends the timelimit for this particular transaction
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Cinema times-out an transaction after certain minutes (ideally 10 minutes). This method allows you to reset this timeout.</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnCancelTrans(System.String,System.String)">
+	<summary>
+ Cancels an inprocess transaction.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Only an UNCOMMITTED transaction can be cancelled using this method</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnCancelBook(System.String,System.Int64)">
+	<summary>
+ Cancels a UNPAID booking
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Cancels an UNPAID booking at the cinema</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnUnpaidToPaid(System.String,System.Int64,System.Decimal,System.String,System.Int16,System.Int16,System.String,System.String,System.String,System.String)">
+	<summary>
+ Converts an UNPAID booking to PAID booking
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Booking Id of the UNPAID booking to be converted to PAID booking</param>
+	<param name="decAmountPaid">Total Amount of the UNPAID booking</param>
+	<param name="strCardNo">Credit card number to be linked with this booking</param>
+	<param name="sntCardExpiryMonth">Expiry Month</param>
+	<param name="sntCardExpiryYear">Expiry Year</param>
+	<param name="strCustomerName">Name of customer as on Card</param>
+	<param name="strCustomerPhone">Customer Phone number</param>
+	<param name="strComments">Comments to write for this booking</param>
+	<param name="strPickupName">Name of the person who will pickup the tickets</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Converts UNPAID booking to PAID. Ideally used by call center module.</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnGetSeatLayout(System.String,System.String,System.Int64,System.Boolean,System.String,System.String,System.Boolean)">
+	<summary>
+ Gets the seat layout of the particular session from the cinema
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="lngSessionId">Session Id to get seat layout for</param>
+	<param name="blnScreenOnTop">Is the screen on Top ???</param>
+	<param name="strMergeOption">???</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Sets the colA property of with the seat layout object</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnSetSeats(System.String,System.String,System.Int64,System.String)">
+	<summary>
+ Changes the newly selected seats
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="strTransId">Temporary Transaction Id (returned by blnInitBook)</param>
+	<param name="lngSessionId">Session Id for which the seats are to be updated</param>
+	<param name="strSelectedSeats">String containing the changed seats selection</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Used in conjunction with GetSeatLayout.</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnSyncData(System.String,System.String[0:,0:])">
+	<summary>
+ Imports the static data from cinema
+ </summary>
+	<param name="strCinemaCode">Cinema Id to import for (as in VISTACS database)</param>
+	<param name="arrOptions">Array of options used while importing data</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Imports the data from cinema and populates the SYN tables</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strSeatInfoByArea(System.Int16)">
+	<summary>
+ Fetches the seat information of the booked seats 
+ </summary>
+	<param name="intAreaNum">Area Num for which the seat info is required</param>
+	<returns>String containing the seat info for particular area</returns>
+	<remarks>Can be called only after AddSeats</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnGetSessionCounters(System.String)">
+	<summary>
+ Updates the Session Counters
+ </summary>
+	<returns>True on success</returns>
+	<remarks>Needs updated version (v3.10.6.12) of Vista Web Service to work</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnRefundTrans(System.String,System.Int64,System.String,System.String)">
+	<summary>
+ Refund the booking at the cinema.
+ </summary>
+	<param name="strCinemaCode">Cinema Id as in VISTACS database</param>
+	<param name="lngBookingId">Booking Id of the PAID booking to be refund</param>
+	<param name="strCardNo">Credit card number to be linked with this booking</param>
+	<param name="strCustomerName">Name of customer as on Card</param>
+	<returns>TRUE if successful else FALSE</returns>
+	<remarks>Refunds paid bookings, once booking is collected cannot be refunded</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.blnGetReconData(System.String,System.DateTime,System.DateTime)">
+	<summary>
+ Gets the Recon Data from the Cinema
+ </summary>
+	<returns>True on success</returns>
+	<remarks>Needs updated version (v3.10.6.12) of Vista Web Service to work</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strBMSSalesData(System.String,System.DateTime,System.DateTime)">
+	<summary>
+ Gets the Sales Data from the Cinema
+ </summary>
+	<returns>xml on success</returns>
+	<remarks>Needs updated version (v4.13.12.16) of Vista Web Service to work</remarks>
+</member><member name="M:Bigtree.VistaRemote.clsBook.strGetVersion">
+	<summary>
+ Gets the version information from this component
+ </summary>
+	<returns>String containing version information</returns>
+	<remarks>To get the component's version information</remarks>
+</member>
+</members>
+</doc>

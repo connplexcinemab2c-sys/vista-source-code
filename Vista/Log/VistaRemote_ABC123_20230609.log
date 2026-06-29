@@ -1,0 +1,9 @@
+** Date=9 Jun 23, 12:43:49, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\
+Source=clsBook, Method=blnSyncData
+CinemaId=ABC123, TransactionId=
+Type=ERROR
+Statement=Query Failed : SELECT Cinema_strID, Cinema_strWebServiceURL, Cinema_strWebServiceDomain, Cinema_strWebServiceLogin, Cinema_strWebServicePWD, Cinema_intWebTimeOut, Cinema_strScreenList, Cinema_strWebServiceVersion FROM tblCinema WITH (NOLOCK) WHERE Cinema_strIsOnline <> 'N' AND Cinema_strID = 'ABC123' ORDER BY Cinema_intSyncSequence, Cinema_strID
+Description=System.Exception: Cinemas doesnot exist or is offline !!!
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaRemote.clsBook.blnSyncData(String strCinemaCode, String[,] arrOptions)
+

@@ -1,0 +1,46 @@
+** Date=12 Sep 24, 23:41:07, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=objExecute
+CinemaId=CL01, TransactionId=
+Type=ERROR
+Statement=FAILED: Synchronize, Params: EXESP,WWW,1,,,,,,,,,,,,
+Description=System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 122.187.205.102:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at Bigtree.VistaRemote.Cinema.VistaWebService.objExecute(String strCommand, String strParam1, String strParam2, String strParam3, String strParam4, String strParam5, String strParam6, String strParam7, String strParam8, String strParam9, String strParam10, String strParam11, String strParam12, String strParam13, String strParam14, String strParam15)
+   at Bigtree.VistaRemote.clsBook.objExecute(String strCinemaId, String strTransId, String strCommand, String strParam1, String strParam2, String strParam3, String strParam4, String strParam5, String strParam6, String strParam7, String strParam8, String strParam9, String strParam10, String strParam11, String strParam12, String strParam13, String strParam14, String strParam15)
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=12 Sep 24, 23:41:07, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnSyncData
+CinemaId=CL01, TransactionId=
+Type=ERROR
+Statement=Synchronize Failed for Cinema : CL01, URL : http://122.187.205.102/VistaWebService/clsBook.asmx
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=12 Sep 24, 23:43:49, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=objExecute
+CinemaId=CL01, TransactionId=
+Type=ERROR
+Statement=FAILED: Synchronize, Params: EXESP,WWW,1,,,,,,,,,,,,
+Description=System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond 122.187.205.102:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetRequestStream(TransportContext& context)
+   at System.Net.HttpWebRequest.GetRequestStream()
+   at System.Web.Services.Protocols.SoapHttpClientProtocol.Invoke(String methodName, Object[] parameters)
+   at Bigtree.VistaRemote.Cinema.VistaWebService.objExecute(String strCommand, String strParam1, String strParam2, String strParam3, String strParam4, String strParam5, String strParam6, String strParam7, String strParam8, String strParam9, String strParam10, String strParam11, String strParam12, String strParam13, String strParam14, String strParam15)
+   at Bigtree.VistaRemote.clsBook.objExecute(String strCinemaId, String strTransId, String strCommand, String strParam1, String strParam2, String strParam3, String strParam4, String strParam5, String strParam6, String strParam7, String strParam8, String strParam9, String strParam10, String strParam11, String strParam12, String strParam13, String strParam14, String strParam15)
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+
+** Date=12 Sep 24, 23:43:49, VistaRemote v20.9.14.2, D:\Sumit\2023\ConnplexB2C\Vista\
+Source=clsBook, Method=blnSyncData
+CinemaId=CL01, TransactionId=
+Type=ERROR
+Statement=Synchronize Failed for Cinema : CL01, URL : http://122.187.205.102/VistaWebService/clsBook.asmx
+WebServiceURL=http://122.187.205.102/VistaWebService/clsBook.asmx
+

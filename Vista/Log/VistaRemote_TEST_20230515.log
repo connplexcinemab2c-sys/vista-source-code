@@ -1,0 +1,20 @@
+** Date=15 May 23, 17:44:57, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138327
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000138327,1820,0001,2,False,WWW--7356,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+
+** Date=15 May 23, 17:48:06, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138331
+Type=ERROR
+Statement=FAILED: AddSeats, Params: 20000138331,1820,0001,2,False,WWW--7356,Y,N,,,,,,,
+Description=94, System.Exception: A call to order tickets from the same client is already in progress
+   at Microsoft.VisualBasic.ErrObject.Raise(Int32 Number, Object Source, Object Description, Object HelpFile, Object HelpContext)
+   at Bigtree.VistaWebService.objBook.udsAddSeats(String strTransId, Int64 intSessId, String strTypeCode, Int16 intQty, String strUserSelectedSeating, String strLicense, Boolean blnIsPaid, Boolean blnOrderXml, Boolean blnVariablePrice, String strAmount)
+WebServiceURL=http://103.69.90.202/VistaWebService/clsBook.asmx
+

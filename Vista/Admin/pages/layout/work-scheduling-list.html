@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<!--
+This is a starter template page. Use this page to start your new project from
+scratch. This page gets rid of all links and provides the needed markup only.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+  <title>Active Security | List of work Scheduling</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="../../plugins/fontawesome-free/css/all.min.css">
+  
+  <!-- Theme style -->
+  <link rel="stylesheet" href="../../dist/css/adminlte.min.css">
+  <!-- Custom style -->
+  <link rel="stylesheet" href="../../dist/css/custom.css">
+   <!-- Select2 -->
+  <link rel="stylesheet" href="../../plugins/select2/css/select2.min.css">
+  <!-- Google Font: Source Sans Pro -->
+  <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
+  <style>
+		.btn.btn-info {
+			padding: .15rem .2rem;
+			font-size: .575rem;
+			line-height: 1.3;
+			border-radius: 0.2rem;
+		}
+		.btn-group-sm>.btn, .btn-sm {
+			padding: .15rem .2rem;
+			font-size: .575rem;
+			line-height: 1.3;
+			border-radius: 0.2rem;
+		}
+		.pagination {
+			display: -ms-flexbox;
+			display: flex;
+			padding-left: 0;
+			list-style: none;
+			border-radius: .25rem;
+			float: right;
+		}
+		.bg-green, .callout.callout-success, .alert-success, .label-success, .modal-success .modal-body {
+			background-color: #00a65a !important;
+		}
+		.label {
+			display: inline;
+			padding: .2em .6em .3em;
+			font-size: 75%;
+			font-weight: 700;
+			line-height: 1;
+			color: #fff;
+			text-align: center;
+			white-space: nowrap;
+			vertical-align: baseline;
+			border-radius: .25em;
+		}
+  </style>
+</head>
+<body class="hold-transition layout-top-nav text-sm">
+<div class="wrapper">
+
+  <!-- Navbar -->
+  <nav class="main-header navbar navbar-expand-md navbar-light navbar-dark">
+    <div class="container-fluid">
+      <a href="../../pages/layout/index.html" class="navbar-brand">
+       
+        <span class="brand-text font-weight-light"> <a href="Index.html"><img src="../../dist/img/activelogo.png" alt="Active Security Logo" width="75px" height="35px"></a></span>
+      </a>
+      
+      <button class="navbar-toggler order-1" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse order-3" id="navbarCollapse">
+        <!-- Left navbar links -->
+        <ul class="navbar-nav">
+          <ul class="navbar-nav">
+          <li class="nav-item dropdown">
+            <a id="dropdownSubMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="nav-link dropdown-toggle">
+			<i class="fa fa-user" aria-hidden="true"></i>  Manage Customers</a>
+              <ul aria-labelledby="dropdownSubMenu1" class="dropdown-menu border-0 shadow">
+				  <li><a href="customer-list.html" class="dropdown-item">Customers List</a></li>
+				  <li><a href="customer-rate-master.html" class="dropdown-item">Customer Rate Master</a></li>
+				  <li><a href="site-master.html" class="dropdown-item">Site Master</a></li>
+             </ul>
+          </li>
+		 <li class="nav-item dropdown">
+            <a id="dropdownSubMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="nav-link dropdown-toggle">
+			<i class="fas fa-building"></i>  Manage Organization</a>
+              <ul aria-labelledby="dropdownSubMenu1" class="dropdown-menu border-0 shadow">
+                <li><a href="company-list.html" class="dropdown-item">Company List</a></li>
+                <li><a href="employee-list.html" class="dropdown-item">Employee List</a></li>
+				<li><a href="shift-list.html" class="dropdown-item">Shift List</a></li>
+				<li><a href="route-list.html" class="dropdown-item">Route List</a></li>
+				<li><a href="supervior-list.html" class="dropdown-item">Supervior Mapping</a></li>
+				<li><a href="shift-list.html" class="dropdown-item">Group List</a></li>
+			  </ul>
+          </li>
+		  <li class="nav-item dropdown">
+            <a id="dropdownSubMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="nav-link dropdown-toggle">
+			<i class="fas fa-building"></i>  Transcations</a>
+              <ul aria-labelledby="dropdownSubMenu1" class="dropdown-menu border-0 shadow">
+                <li><a href="guard-in-outtime.html" class="dropdown-item">Guard In-Out Time</a></li>
+            	<li><a href="parking-intime.html" class="dropdown-item">Parking In-Out Time</a></li>
+				<li><a href="issue-ticketparking.html" class="dropdown-item">Issue Ticket Parking </a></li>
+			  </ul>
+          </li>
+		   <li class="nav-item dropdown">
+            <a id="dropdownSubMenu1" href="#" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" class="nav-link dropdown-toggle">
+			<i class="fas fa-building"></i>  Scheduling</a>
+              <ul aria-labelledby="dropdownSubMenu1" class="dropdown-menu border-0 shadow">
+                <li><a href=".html" class="dropdown-item">Work Scheduling</a></li>
+            	<li><a href="parking-intime.html" class="dropdown-item">Parking In-Out Time</a></li>
+				<li><a href="issue-ticketparking.html" class="dropdown-item">Issue Ticket Parking </a></li>
+			  </ul>
+          </li>
+        </ul>
+        </ul>
+      </div>
+
+      <!-- Right navbar links -->
+      <ul class="order-1 order-md-3 navbar-nav navbar-no-expand ml-auto">
+        <!-- Messages Dropdown Menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link" data-toggle="dropdown" href="#">
+            <i class="fas fa-comments"></i>
+            <span class="badge badge-danger navbar-badge">3</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+            <a href="#" class="dropdown-item">
+              <!-- Message Start -->
+              <div class="media">
+                <img src="../../dist/img/user1-128x128.jpg" alt="User Avatar" class="img-size-50 mr-3 img-circle">
+                <div class="media-body">
+                  <h3 class="dropdown-item-title">
+                    Brad Diesel
+                    <span class="float-right text-sm text-danger"><i class="fas fa-star"></i></span>
+                  </h3>
+                  <p class="text-sm">Call me whenever you can...</p>
+                  <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i> 4 Hours Ago</p>
+                </div>
+              </div>
+              <!-- Message End -->
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item">
+              <!-- Message Start -->
+              <div class="media">
+                <img src="../../dist/img/user8-128x128.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+                <div class="media-body">
+                  <h3 class="dropdown-item-title">
+                    John Pierce
+                    <span class="float-right text-sm text-muted"><i class="fas fa-star"></i></span>
+                  </h3>
+                  <p class="text-sm">I got your message bro</p>
+                  <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i> 4 Hours Ago</p>
+                </div>
+              </div>
+              <!-- Message End -->
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item">
+              <!-- Message Start -->
+              <div class="media">
+                <img src="../../dist/img/user3-128x128.jpg" alt="User Avatar" class="img-size-50 img-circle mr-3">
+                <div class="media-body">
+                  <h3 class="dropdown-item-title">
+                    Nora Silvester
+                    <span class="float-right text-sm text-warning"><i class="fas fa-star"></i></span>
+                  </h3>
+                  <p class="text-sm">The subject goes here</p>
+                  <p class="text-sm text-muted"><i class="far fa-clock mr-1"></i> 4 Hours Ago</p>
+                </div>
+              </div>
+              <!-- Message End -->
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item dropdown-footer">See All Messages</a>
+          </div>
+        </li>
+        <!-- Notifications Dropdown Menu -->
+        <li class="nav-item dropdown">
+          <a class="nav-link" data-toggle="dropdown" href="#">
+            <i class="far fa-bell"></i>
+            <span class="badge badge-warning navbar-badge">15</span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
+            <span class="dropdown-header">15 Notifications</span>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item">
+              <i class="fas fa-envelope mr-2"></i> 4 new messages
+              <span class="float-right text-muted text-sm">3 mins</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item">
+              <i class="fas fa-users mr-2"></i> 8 friend requests
+              <span class="float-right text-muted text-sm">12 hours</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item">
+              <i class="fas fa-file mr-2"></i> 3 new reports
+              <span class="float-right text-muted text-sm">2 days</span>
+            </a>
+            <div class="dropdown-divider"></div>
+            <a href="#" class="dropdown-item dropdown-footer">See All Notifications</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-widget="control-sidebar" data-slide="true" href="#" role="button"><i
+              class="fas fa-th-large"></i></a>
+        </li>
+		<li class="nav-item dropdown user-menu">
+            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="true">
+                              <img src="../../dist/img/avatar5.png" alt="User Image" class="user-image img-circle elevation-2">
+                            <span class="d-none d-md-inline">Seema Makhija</span>
+							 
+            </a>
+            <ul class="dropdown-menu dropdown-menu-lg dropdown-menu-right" style="left: inherit; right: 0px;">
+              <!-- User image -->
+              <li class="user-header bg-primary">
+                                  <img src="../../dist/img/avatar5.png" alt="User Image" class="img-circle elevation-2">
+                
+
+               <p>
+                  Seema Makhija - SuperAdmin
+                  <small>Member since Dec. 2020</small>
+                </p>
+              </li>
+              <!-- Menu Footer-->
+              <li class="user-footer">
+                <a href="../../pages/examples/profile.html" class="btn btn-default btn-flat">Profile</a>
+
+                <a class="btn btn-default btn-flat float-right" href="../../pages/examples/login.html">Sign out</a>
+                <form id="logout-form" action="" method="POST" style="display: none;">
+                  <input type="hidden" name="_token" value="YCPrw4YQcAHSxcIwEqDvfUKwFb726vmppUKp1hl4">                </form>
+              </li>
+            </ul>
+          </li>
+		
+      </ul>
+    </div>
+  </nav>
+  <!-- /.navbar -->
+
+  <!-- Content Wrapper. Contains page content -->
+  <div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+      <div class="container-fluid">
+        <div class="row mb-2">
+          <div class="col-sm-6">
+            <h1 class="m-0 text-dark"><small>Manage work schedule List</small></h1>
+          </div><!-- /.col -->
+          <div class="col-sm-6">
+            <ol class="breadcrumb float-sm-right">
+              <li class="breadcrumb-item"><a href="Index.html">Home</a></li>
+			  <li class="breadcrumb-item">Work Schedule List</li>
+            </ol>
+          </div><!-- /.col -->
+        </div><!-- /.row -->
+      </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+
+    <!-- Main content -->
+     <section class="content">
+      <div class="row" style="font-size:0.75rem;">
+        <div class="col-12">
+          <div class="card">
+            <div class="card-header">
+              <h3 class="card-title">Work Schedule List</h3>
+			    <div class="input-group-append">
+                      <ul class="nav nav-pills ml-auto">
+                    <li >
+					  <a class="btn btn-block btn-primary btn-xs" href="../../pages/layout/work-scheduling.html">Work Schedule setup</a>
+                    </li>
+                  </ul>
+                </div>
+            </div>
+            <!-- /.card-header -->
+            <div class="card-body">
+              <table id="example2" class="table table-bordered table-hover">
+                <thead>
+                <tr>
+                  <th>Sr.No</th>
+                  <th>Date</th>
+				  <th>DutyNo</th>
+				  <th>Employee</th>
+				  <th>Site</th>
+				  <th>Shift</th>
+				  <th>FromTime</th>
+                  <th>ToTime</th>
+                  <th>Dayofweek</th>
+				  <th>Rate/Hours</th>
+				  <th>AlertRequired</th>
+				  <th>PaymentType</th>
+				  <th>CreatedBy</th>
+				  <th>ModifyBy</th>
+				  <th>Status</th>
+				  <th>Action</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <td>1</td>
+				  <td>2021-01-05</td>
+                  <td><a href="#">WS-167867</a></td>
+                  <td>E864-Sachpreet</td>
+                  <td>AS349-Crossroads</td>
+                  <td>FLEXIBLE</td>
+                  <td>2021-01-05 16:30:00</td>
+                  <td>2021-01-06 00:30:00</td>
+				  <td>Monday</td>				  
+				  <td>14.00</td>				  
+                  <td>Yes</td>				  
+				  <td>C</td>				  
+				  <td>Sumit-23.12.20 03:17 AM</td>
+				  <td>Admin-23.12.20 05:00 AM</td>
+                  <td><span class="label label-success">Accpted</span></td>
+				  <td>
+					<div class="btn-group btn-group-sm" >
+                        <a href="#" class="btn btn-info"  data-toggle="tooltip" title="Edit"><i class="fas fa-edit"></i></a>
+					</div>
+					<div class="btn-group btn-group-sm">      
+					  <a href="#" class="btn btn-danger" data-toggle="tooltip" title="Remove"><i class="fas fa-trash"></i></a>
+					</div>				
+ 				  </td>
+                </tr> 
+							
+                </tbody>
+              </table>
+            </div>
+            <!-- /.card-body -->
+          </div>
+          <!-- /.card -->
+
+      
+          <!-- /.card -->
+        </div>
+        <!-- /.col -->
+      </div>
+      <!-- /.row -->
+    </section>
+  <!-- /.content-wrapper -->
+
+  <!-- Control Sidebar -->
+  <aside class="control-sidebar control-sidebar-dark">
+    <!-- Control sidebar content goes here -->
+    <div class="p-3">
+      <h5>Title</h5>
+      <p>Sidebar content</p>
+    </div>
+  </aside>
+  <!-- /.control-sidebar -->
+ 
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <!-- Default to the left -->
+    Copyright &copy; 2020-2021 <a href="#">Active security</a>.All rights reserved.
+  </footer>
+</div>
+<!-- ./wrapper -->
+
+<!-- REQUIRED SCRIPTS -->
+
+<!-- jQuery -->
+<script src="../../plugins/jquery/jquery.min.js"></script>
+<!-- Select2 -->
+<script src="../../plugins/select2/js/select2.full.min.js"></script>
+<!-- Bootstrap 4 -->
+<script src="../../plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<!-- AdminLTE App -->
+<script src="../../dist/js/adminlte.min.js"></script>
+<!-- ChartJS -->
+<script src="../../plugins/chart.js/Chart.min.js"></script>
+<!-- AdminLTE for demo purposes -->
+<script src="../../dist/js/demo.js"></script>
+<!-- PAGE SCRIPTS -->
+<script src="../../dist/js/pages/dashboard2.js"></script>
+<!-- page script -->
+<!-- DataTables -->
+<script src="../../plugins/datatables/jquery.dataTables.min.js"></script>
+<script src="../../plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="../../plugins/datatables-responsive/js/dataTables.responsive.min.js"></script>
+<script src="../../plugins/datatables-responsive/js/responsive.bootstrap4.min.js"></script>
+<script>
+  $(function () {
+     $('.select2').select2()
+    $("#example1").DataTable({
+      "responsive": true,
+      "autoWidth": false,
+    });
+    $('#example2').DataTable({
+      "paging": true,
+      "lengthChange": false,
+      "searching": false,
+      "ordering": true,
+      "info": true,
+      "autoWidth": false,
+      "responsive": true,
+    });
+  });
+</script>
+</body>
+</html>

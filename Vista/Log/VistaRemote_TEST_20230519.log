@@ -1,0 +1,32 @@
+** Date=19 May 23, 11:03:25, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138971
+Type=ERROR
+Statement=FAILED: SetSeats, Params: 20000138971,1963,|2|0000000012|3|1|19|0000000012|3|1|18|,WWW--7356,,,,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=19 May 23, 11:04:31, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138971
+Type=ERROR
+Statement=FAILED: SetSeats, Params: 20000138971,1963,|2|0000000012|3|1|19|,WWW--7356,,,,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=19 May 23, 11:04:49, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138971
+Type=ERROR
+Statement=FAILED: SetSeats, Params: 20000138971,1963,|1|0000000012|3|1|19|,WWW--7356,,,,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
+** Date=19 May 23, 11:05:01, VistaRemote v20.9.14.2, D:\Sumit\2021\demo\Member\ (VistaWebService v5.22.11.22)
+Source=clsBook, Method=objExecute
+CinemaId=TEST, TransactionId=20000138971
+Type=ERROR
+Statement=FAILED: SetSeats, Params: 20000138971,1963,|1|0000000012|3|1|18|,WWW--7356,,,,,,,,,,,
+Description=5, An unexpected error/database error/component error has occured
+WebServiceURL=http://103.124.23.42/VistaWebService/clsBook.asmx
+
