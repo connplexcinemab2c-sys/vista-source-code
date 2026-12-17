@@ -1182,4 +1182,35 @@ public class api : System.Web.Services.WebService
         WriteJson(jsonData);
     }
 
+    // Extends Vista's temporary seat hold for a transaction (payment-page heartbeat).
+    [WebMethod(EnableSession = true)]
+    [ScriptMethod(ResponseFormat = ResponseFormat.Json)]
+    public void ContinueTrans(string strCinemaId, string strTransId)
+    {
+        Common objcommon = new Common();
+        string strLicenceType = objcommon.GetLicenceType(strCinemaId);
+        string errormeg, statuscode;
+        objBook.blnSetSettings("ConnectionString", ConfigurationManager.ConnectionStrings["databaseConnectionString"].ConnectionString);
+        objBook.blnSetSettings("LicenseType", strLicenceType);
+
+        if (objBook.blnContinueTrans(strCinemaId, strTransId))
+        {
+            errormeg = "Success";
+            statuscode = successMsg;
+        }
+        else
+        {
+            errormeg = "fail";
+            statuscode = failMsg;
+        }
+        var jsonData = new
+        {
+            Status = statuscode,
+            msg = errormeg,
+            data = new { intException = objBook.intException, strException = objBook.strException }
+        };
+
+        WriteJson(jsonData);
+    }
+
 }
