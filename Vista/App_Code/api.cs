@@ -1058,4 +1058,128 @@ public class api : System.Web.Services.WebService
 
     }
 
+    // Needs Bigtree.VistaRemote.dll 23.10.18.3 or later (blnAddSeatsEx / blnUpdateOrder).
+    // Same as AddSeats, but Vista also returns strOrderData: the ticket line Ids that
+    // UpdateOrder needs to change ticket prices (coupon discounts).
+    [WebMethod(EnableSession = true)]
+    [ScriptMethod(ResponseFormat = ResponseFormat.Json)]
+    public void AddSeatsEx(string CinemaId, string strTransId, string strSessId, string strType, string intQty)
+    {
+        Common objcommon = new Common();
+        string strLicenceType = objcommon.GetLicenceType(CinemaId);
+        string errormeg, statuscode;
+        object strresponse;
+        objBook.blnSetSettings("ConnectionString", ConfigurationManager.ConnectionStrings["databaseConnectionString"].ConnectionString);
+        objBook.blnSetSettings("LicenseType", strLicenceType);
+
+        string strOrderXml =
+            "<Order><Tickets><Ticket>" +
+            "<TicketTypeCode>" + System.Security.SecurityElement.Escape(strType ?? "") + "</TicketTypeCode>" +
+            "<Quantity>" + Convert.ToInt16(intQty) + "</Quantity>" +
+            "<Price>-1</Price>" +
+            "</Ticket></Tickets></Order>";
+
+        if (objBook.blnAddSeatsEx(CinemaId, strTransId, Convert.ToInt64(strSessId), strOrderXml, true, ""))
+        {
+            strresponse = objBook;
+            errormeg = "Success";
+            statuscode = successMsg;
+        }
+        else
+        {
+            if (objBook.intException == 3)
+            {
+                objBook.blnCancelTrans(CinemaId, strTransId);
+            }
+
+            strresponse = new { intException = objBook.intException, strException = objBook.strException };
+            errormeg = "fail";
+            statuscode = failMsg;
+        }
+        var jsonData = new
+        {
+            Status = statuscode,
+            msg = errormeg,
+            data = strresponse
+        };
+
+        WriteJson(jsonData);
+    }
+
+    // Changes ticket prices on an open transaction (after AddSeatsEx).
+    // strTicketPrices: "Id:PriceEach|Id:PriceEach", Ids from strOrderData, PriceEach in paise
+    // including tax. Passed in this form rather than XML because ASP.NET request validation
+    // rejects '<' in query strings.
+    [WebMethod(EnableSession = true)]
+    [ScriptMethod(ResponseFormat = ResponseFormat.Json)]
+    public void UpdateOrder(string strCinemaId, string strTransId, string strTicketPrices)
+    {
+        Common objcommon = new Common();
+        string strLicenceType = objcommon.GetLicenceType(strCinemaId);
+        string errormeg, statuscode;
+        object strresponse;
+
+        StringBuilder sbTickets = new StringBuilder();
+        string strParseError = null;
+        foreach (string strLine in (strTicketPrices ?? "").Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries))
+        {
+            string[] arrParts = strLine.Split(':');
+            long lngId, lngPriceEach;
+            if (arrParts.Length != 2 || !long.TryParse(arrParts[0].Trim(), out lngId) || !long.TryParse(arrParts[1].Trim(), out lngPriceEach) || lngPriceEach < 0)
+            {
+                strParseError = "Invalid strTicketPrices entry: " + strLine;
+                break;
+            }
+            sbTickets.Append("<Ticket><Id>" + lngId + "</Id><PriceEach>" + lngPriceEach + "</PriceEach></Ticket>");
+        }
+        if (strParseError == null && sbTickets.Length == 0)
+        {
+            strParseError = "strTicketPrices is empty";
+        }
+
+        if (strParseError != null)
+        {
+            var errorJson = new
+            {
+                Status = failMsg,
+                msg = "fail",
+                data = new { intException = -1, strException = strParseError }
+            };
+            WriteJson(errorJson);
+            return;
+        }
+
+        objBook.blnSetSettings("ConnectionString", ConfigurationManager.ConnectionStrings["databaseConnectionString"].ConnectionString);
+        objBook.blnSetSettings("LicenseType", strLicenceType);
+
+        string strOrderXml = "<OrderData><Tickets>" + sbTickets.ToString() + "</Tickets></OrderData>";
+
+        if (objBook.blnUpdateOrder(strCinemaId, strTransId, strOrderXml))
+        {
+            errormeg = "Success";
+            statuscode = successMsg;
+        }
+        else
+        {
+            errormeg = "fail";
+            statuscode = failMsg;
+        }
+        strresponse = new
+        {
+            intException = objBook.intException,
+            strException = objBook.strException,
+            curTotal = objBook.curTotal,
+            curTicketsTotal = objBook.curTicketsTotal,
+            strOrderXml = strOrderXml
+        };
+        var jsonData = new
+        {
+            Status = statuscode,
+            msg = errormeg,
+            data = strresponse
+        };
+
+        WriteJson(jsonData);
+    }
+
 }
